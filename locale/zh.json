@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek 云端语音输入",
+    "description": "使用已登录的 DeepSeek 账号或 DEEPSEEK_API_KEY，通过云端 ASR 接口识别语音。"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DeepSeek Cloud Voice Input",
+    "description": "Recognize speech with the DeepSeek cloud ASR endpoint using the signed-in account or DEEPSEEK_API_KEY."
+  }
+}

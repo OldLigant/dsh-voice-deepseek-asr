@@ -1,0 +1,40 @@
+{
+  "name": "dsh-voice-deepseek-asr",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DeepSeek cloud speech recognition provider for the experimental Voice Input bundle",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "README.md"
+  ],
+  "icon": "./icon.svg",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "author": "OldLigant",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OldLigant/dsh-voice-deepseek-asr.git"
+  },
+  "homepage": "https://github.com/OldLigant/dsh-voice-deepseek-asr#readme",
+  "bugs": {
+    "url": "https://github.com/OldLigant/dsh-voice-deepseek-asr/issues"
+  }
+}

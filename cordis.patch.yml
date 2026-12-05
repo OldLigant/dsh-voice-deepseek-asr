@@ -1,0 +1,25 @@
+# Adds the DeepSeek cloud recognizer to the experimental Voice Input bundle.
+#
+# Enable "@deepseek-ai/dsh-experimental-voice-input-bundle" as well: it supplies
+# the speech service, the Remote namespace and the microphone UI. This layer
+# runs after that bundle, so it also makes DeepSeek the default recognizer.
+# The user's own choice in Voice Input details still wins over this default.
+#
+# If the official bundle is disabled, the override row below is skipped with a
+# warning and only the provider row waits for the speech service.
+- id: speech-to-text
+  config:
+    defaultProvider: deepseek-asr
+    language: auto
+
+- insert:
+    - id: voice-deepseek-asr
+      name: 'dsh-voice-deepseek-asr'
+      # Optional overrides; every field has a default.
+      # config:
+      #   providerId: deepseek-asr
+      #   endpoint: https://api.deepseek.com/v1/tools/asr
+      #   apiKeyEnv: DEEPSEEK_API_KEY
+      #   timeoutMs: 60000
+      #   maxRequestBytes: 8388608
+      #   maxDurationSeconds: 120
